@@ -1,0 +1,1 @@
+Die Pfarre Aspern ist Teil des diözesanen Netzwerkes [FairWandeln](FairWandeln).
