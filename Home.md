@@ -1,5 +1,5 @@
 # Hallo im Aspern-Wiki!
 
-* [Aspern Fair Wandeln](Aspern_Fair_Wandeln)
+* [AspernFairWandeln](AspernFairWandeln)
 
 + [ChangeImBild](ChangeImBild)
